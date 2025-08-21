@@ -5,9 +5,6 @@ const input = document.querySelector("input#gridInput");
 const btnGridInput = document.querySelector("#btnGridInput");
 const grid = document.querySelector(".grid");
 
-
-
-
 function drawGrid(dim) {
     for (i=1; i<=dim; i++) {
         const row = document.createElement("div");
@@ -20,5 +17,22 @@ function drawGrid(dim) {
         }
     }
 }
+
+function update() {
+    gridDim = Number(input.value);
+    input.value = "";
+    grid.innerHTML = "";
+    drawGrid(gridDim);
+}
+
+btnGridInput.addEventListener("click", () => {
+    update();
+});
+
+input.addEventListener("keyup", (e) => {
+    if (e.key === "Enter") {
+        update();
+    }
+});
 
 drawGrid(gridDim);
