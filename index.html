@@ -7,8 +7,22 @@
     <link rel = "stylesheet" href = "./css/style.css">
 </head>
 <body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Etch-a-Sketch</h1>
+            <p class="desc">Drag your mouse pointer through the grid to draw a picture!
+                You can change the resolution of the grid by entereing a new value below.
+            </p>
+            <div class="gridInputRow">
+                <label for="gridInput" class="gridInputLabel">Squares per side:</label>
+                <input id="gridInput" size="5">
+                <button id="btnGridInput">Update</button>
+            </div>
+        </div>
+        <div class="grid"></div>
+        <div class="footer">Created by See-Monkey</div>
 
-    
-    <script src = "./js/javascript.js"></script>
+    </div>
+    <script src="./js/javascript.js"></script>
 </body>
 </html>
